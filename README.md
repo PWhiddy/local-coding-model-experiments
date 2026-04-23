@@ -1,6 +1,6 @@
 ## Local coding model experiments
 
-#### Render Triangles with wgpu and winit - 4/23/26 - qwen3.6-27b-q3_k_m
+#### [Render Triangles with wgpu and winit](./4-23-26-10k-triangles) - 4/23/26 - qwen3.6-27b-q3_k_m
 
   This task is a little tricker than it may seem because almost all code on the internet with these libraries uses older api versions, so pretty much any model will write the wrong version on the first try, and will need to inspect the errors, search the docs for api changes, and then correct it. Final message asks it to add animation.
 
@@ -17,3 +17,4 @@
 	- can you make all the triangles animate in circles?
 	- done?
 
+  <img src="./4-23-26-10k-triangles/10ktriangles.gif" alt="10k triangles animation" />

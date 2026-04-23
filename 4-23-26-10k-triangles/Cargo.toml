@@ -1,0 +1,11 @@
+[package]
+name = "random-triangles"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+wgpu = { version = "29.0.1", features = ["vulkan"] }
+winit = { version = "0.30.13", features = ["x11", "wayland"] }
+fastrand = "2"
+bytemuck = "1"
+pollster = "0.4"
